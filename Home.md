@@ -1,6 +1,9 @@
-Welcome to the ICT2101-2201-Team-Project wiki!
-The second task is to set up your team’s wiki on GitHub. Provide an introduction of your group’s
-project and how your team intends to address the problem in your project. You should use the
-wiki page to document the updates of your project.
-Include your team members’ roles decided in point 3C in your GitHub’s Wiki and your Slack
-channel and pin the message to your team’s channel.
+# Roles
+
+- TEAM LEAD* (Den)
+- TECH LEAD (Hakim)
+- FULL-STACK DEVELOPER* (Malcolm)
+- FRONT-END DEVELOPER (Zachary)
+- BACK-END DEVELOPER (Den)
+- QA ENGINEER* (Brendan)
+- UI/UX DESIGNER (Rudhi)
