@@ -1,4 +1,25 @@
-## Client initial requirements:
+## Client background
+
+In the aircon service team of an aircon retailer company, work allocation is assigned weekly every
+Monday. The workload allocation planning will start every Thursday of the week. Hence, all
+employee’s availabilities must be informed in the system every Wednesday to be considered in the
+planning. If employees miss the weekly deadline, requests would be dealt with on a case-by-case
+basis.
+The company only sells two brands of aircon: M Electric and Dicon. Only certified technicians for the
+brand are qualified to do the installation or servicing.
+The weekly roster is dependent on the team’s availability and the job required. Currently, there are
+six vans. Each van is made up of one driver and a qualified technician for each brand. Unless the van
+is servicing or installing only a particular brand, then one driver and a qualified technician for the
+brand.
+The manager will make their assignments such that there should be at least three vans can be on
+service daily except for Sunday and public holidays. The team consist of 6 drivers and 11 technicians.
+Currently, only 2 technicians are qualified to service for both brands. There are five technicians
+qualified only to work on M Electric aircons and four technicians only for Dicon. The minimum
+manpower for a van is two and the maximum is three. All staff are given 7 days annual leave.
+A van will be sent to the workshop for servicing every two months. On average, there are more than
+20 jobs for aircon installation and servicing daily.
+
+## Client initial requirements
 
 1. The app should be Web-based in a language of your choosing
  - HTML, CSS (Bootstrap), JavaScript
