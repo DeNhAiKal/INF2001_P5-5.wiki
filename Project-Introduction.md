@@ -1,6 +1,7 @@
 ## Client initial requirements:
 
 1. The app should be Web-based in a language of your choosing
+ - HTML, CSS (Bootstrap), JavaScript
 2. The manager should be able to visualise the staff workload immediately on the landing page
 3. The manager should be able to allocate jobs to staff for one week at a time
 4. The manager should be able to view up to three staff availability and any relevant information
